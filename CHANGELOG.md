@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.3.1](https://github.com/rhuanbarreto/ha-house-inventory/compare/v0.3.0...v0.3.1) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-query to v5.108.10 ([#52](https://github.com/rhuanbarreto/ha-house-inventory/issues/52)) ([640c235](https://github.com/rhuanbarreto/ha-house-inventory/commit/640c23510e65f3ecb770a3829e5bdda26f81ea37))
+* **deps:** update dependency @tanstack/react-router to v1.172.1 ([#50](https://github.com/rhuanbarreto/ha-house-inventory/issues/50)) ([bf91b85](https://github.com/rhuanbarreto/ha-house-inventory/commit/bf91b85c25e651eef568c64c8bac3a2ca049d014))
+* **deps:** update dependency hono to v4.13.26 [security] ([#55](https://github.com/rhuanbarreto/ha-house-inventory/issues/55)) ([efda0a2](https://github.com/rhuanbarreto/ha-house-inventory/commit/efda0a2112692cbd3c47503e8271b0d8ac2d2c43))
+* **deps:** update dependency hono to v4.13.28 [security] ([#73](https://github.com/rhuanbarreto/ha-house-inventory/issues/73)) ([bd19836](https://github.com/rhuanbarreto/ha-house-inventory/commit/bd198367753b665571b7592e11bd695af7f459f5))
+* **deps:** update react monorepo to v19.3.1 ([#70](https://github.com/rhuanbarreto/ha-house-inventory/issues/70)) ([848a080](https://github.com/rhuanbarreto/ha-house-inventory/commit/848a0805a9c6a2109a8fe61c3a2399dad51e5818))
+
 ## [0.3.0](https://github.com/rhuanbarreto/ha-house-inventory/compare/v0.2.3...v0.3.0) (2026-04-26)
 
 ### Features
