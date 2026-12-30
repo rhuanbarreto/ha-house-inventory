@@ -1,6 +1,6 @@
 {
   "name": "ha-house-inventory",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Release tooling for the House Inventory HA add-on",
   "devDependencies": {
     "@commitlint/cli": "20.5.3",
